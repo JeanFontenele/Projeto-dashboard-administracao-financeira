@@ -1,0 +1,229 @@
+[21-Aug-2025 22:31:01 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:01 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:01 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 22:31:12 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:12 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:12 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 22:31:13 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:13 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:13 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 22:31:14 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:14 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 22:31:14 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:02:51 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:02:51 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:02:51 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:03:27 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:03:27 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:03:27 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:06:36 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:06:36 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:06:36 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:06:38 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:06:38 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:06:38 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:06:43 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:06:43 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:06:43 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:09:15 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:09:15 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:09:15 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:09:16 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:09:16 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:09:16 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:30:44 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:30:44 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:30:44 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:30:45 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:30:45 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:30:45 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:33:28 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:33:28 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:33:28 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:34:14 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:34:14 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:34:14 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:36:50 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:36:50 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:36:50 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:44:43 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:43 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:43 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:43 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:44:45 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:45 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:45 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:45 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[21-Aug-2025 23:44:51 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:51 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:51 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[21-Aug-2025 23:44:51 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 00:12:19 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 00:12:19 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 00:12:19 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 00:12:19 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 02:37:19 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 02:37:19 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 02:37:19 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 02:37:19 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 02:37:20 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 02:37:20 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 02:37:20 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 02:37:20 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 03:19:05 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 03:19:05 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 03:19:05 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 03:19:05 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 06:09:38 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 06:09:38 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 06:09:38 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 06:09:38 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 07:29:30 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 07:29:30 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 07:29:30 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 07:29:30 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 07:31:55 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 07:31:55 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 07:31:55 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 07:31:55 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 08:26:39 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 09:37:00 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 09:37:00 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 09:37:00 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 09:37:00 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 12:37:15 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:37:15 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:37:15 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:37:15 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 12:37:18 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:37:18 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:37:18 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:37:18 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 12:44:34 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:44:34 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:44:34 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 12:44:34 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 14:40:25 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:40:25 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:40:25 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:40:25 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 14:43:28 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:43:28 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:43:28 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:43:28 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
+[22-Aug-2025 14:58:45 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:58:45 America/Sao_Paulo] PHP Warning:  include(Application.php): Failed to open stream: No such file or directory in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:58:45 America/Sao_Paulo] PHP Warning:  include(): Failed opening 'Application.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home1/jean4698/public_html/index.php on line 7
+[22-Aug-2025 14:58:45 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Class "Application" not found in /home1/jean4698/public_html/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home1/jean4698/public_html/index.php on line 14
